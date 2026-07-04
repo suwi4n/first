@@ -1,0 +1,13 @@
+[package]
+name = "jun"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.34.3"
+egui = "0.34.3"
+reqwest = { version = "0.13.4", features = ["json", "hickory-dns"] }
+serde = { version = "1.0.228", features = ["derive"] }
+tokio = { version = "1.52.3", features = ["full"] }
+chrono = "0.4"
+chrono-tz = "0.10.4"
